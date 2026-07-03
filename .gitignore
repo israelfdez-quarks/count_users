@@ -11,3 +11,4 @@ wheels/
 
 # Data & generated CSV files (source data + report exports)
 *.csv
+.idea
